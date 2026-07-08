@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python-headless
+albumentations
+timm
+torch
+torchvision
+matplotlib
+ipykernel

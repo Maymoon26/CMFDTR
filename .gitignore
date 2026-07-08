@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+Previous Models/
